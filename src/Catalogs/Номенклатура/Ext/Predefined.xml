@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="aaed6096-236c-4bef-b478-afc2ccf26b87">
+		<Name>Материалы</Name>
+		<Code>000000003</Code>
+		<Description>Материалы (собственные)</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="8e8f9e82-7b86-444a-b725-a7cc816f8988">
+		<Name>МатериалыКлиента</Name>
+		<Code>000000004</Code>
+		<Description>Материалы клиента</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="7098b2df-fdc8-4cfd-bd71-55a936a10760">
+		<Name>Товары</Name>
+		<Code>000000001</Code>
+		<Description>Товары</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+	<Item id="e39af57a-b84e-4901-b2a1-e87e3351a4e6">
+		<Name>Услуги</Name>
+		<Code>000000002</Code>
+		<Description>Услуги</Description>
+		<IsFolder>true</IsFolder>
+	</Item>
+</PredefinedData>
